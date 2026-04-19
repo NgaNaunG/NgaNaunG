@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @NgaNaunG
 - 👀 I’m interested in creating and developing
-- 🌱 I’m currently learning python programming
+- 🌱 I’m currently learning web programming
 - 💞️ I’m looking to collaborate on mini project with team
 
 <!---
